@@ -1,0 +1,260 @@
+{
+  "title": "Gestione delle manutenzioni del verde",
+  "description": "Smistamento e monitoraggio delle richieste di manutenzione del verde pubblico per stato, priorità e quartiere.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "richieste-manutenzione",
+      "title": "Richieste di manutenzione",
+      "description": "Bacheca delle segnalazioni inventate, organizzate per fase di lavorazione.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "8"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "2"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Codice richiesta",
+        "Intervento",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "VG-0771",
+          "Potatura alberi",
+          "Lumo Alto",
+          "Alta",
+          "Da valutare"
+        ],
+        [
+          "VG-0772",
+          "Ripristino aiuola",
+          "Vela Nuova",
+          "Media",
+          "Pianificata"
+        ],
+        [
+          "VG-0773",
+          "Rimozione ramo caduto",
+          "Nubi Est",
+          "Alta",
+          "In lavorazione"
+        ],
+        [
+          "VG-0774",
+          "Taglio erba",
+          "Lumo Alto",
+          "Bassa",
+          "Completata"
+        ],
+        [
+          "VG-0775",
+          "Controllo irrigazione",
+          "Borgo Vela",
+          "Media",
+          "Da valutare"
+        ],
+        [
+          "VG-0776",
+          "Potatura siepe",
+          "Nubi Est",
+          "Bassa",
+          "Pianificata"
+        ],
+        [
+          "VG-0777",
+          "Ripristino panchina",
+          "Parco Lumo",
+          "Media",
+          "In lavorazione"
+        ],
+        [
+          "VG-0778",
+          "Pulizia area verde",
+          "Vela Nuova",
+          "Bassa",
+          "In lavorazione"
+        ]
+      ],
+      "form": [
+        "Codice richiesta",
+        "Intervento",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "interventi-pianificati",
+      "title": "Interventi pianificati",
+      "description": "Attività già assegnate o programmate, consultabili per quartiere e priorità.",
+      "metrics": [
+        {
+          "label": "Interventi pianificati",
+          "value": "6"
+        },
+        {
+          "label": "Da avviare",
+          "value": "3"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Codice intervento",
+        "Attività",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "IP-204",
+          "Potatura filare",
+          "Lumo Alto",
+          "Alta",
+          "Pianificata"
+        ],
+        [
+          "IP-205",
+          "Taglio erba",
+          "Vela Nuova",
+          "Bassa",
+          "Da avviare"
+        ],
+        [
+          "IP-206",
+          "Verifica impianto irriguo",
+          "Nubi Est",
+          "Media",
+          "In corso"
+        ],
+        [
+          "IP-207",
+          "Pulizia aiuole",
+          "Borgo Vela",
+          "Bassa",
+          "Da avviare"
+        ],
+        [
+          "IP-208",
+          "Messa a dimora alberi",
+          "Parco Lumo",
+          "Media",
+          "Pianificata"
+        ],
+        [
+          "IP-209",
+          "Controllo giochi verdi",
+          "Vela Nuova",
+          "Media",
+          "In corso"
+        ]
+      ],
+      "form": [
+        "Codice intervento",
+        "Attività",
+        "Quartiere",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "lavori-completati",
+      "title": "Lavori completati",
+      "description": "Interventi conclusi di recente con esito e quartiere di riferimento.",
+      "metrics": [
+        {
+          "label": "Conclusi nel periodo",
+          "value": "7"
+        },
+        {
+          "label": "Esito regolare",
+          "value": "6"
+        },
+        {
+          "label": "Da verificare",
+          "value": "1"
+        }
+      ],
+      "columns": [
+        "Codice lavoro",
+        "Intervento",
+        "Quartiere",
+        "Esito",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "LC-511",
+          "Rimozione ramo secco",
+          "Lumo Alto",
+          "Regolare",
+          "Completata"
+        ],
+        [
+          "LC-512",
+          "Ripristino prato",
+          "Nubi Est",
+          "Regolare",
+          "Completata"
+        ],
+        [
+          "LC-513",
+          "Sistemazione aiuola",
+          "Vela Nuova",
+          "Da verificare",
+          "Completata"
+        ],
+        [
+          "LC-514",
+          "Potatura siepe",
+          "Borgo Vela",
+          "Regolare",
+          "Completata"
+        ],
+        [
+          "LC-515",
+          "Pulizia sentiero verde",
+          "Parco Lumo",
+          "Regolare",
+          "Completata"
+        ],
+        [
+          "LC-516",
+          "Riparazione irrigazione",
+          "Lumo Alto",
+          "Regolare",
+          "Completata"
+        ],
+        [
+          "LC-517",
+          "Taglio erba",
+          "Nubi Est",
+          "Regolare",
+          "Completata"
+        ]
+      ],
+      "form": [
+        "Codice lavoro",
+        "Intervento",
+        "Quartiere",
+        "Esito",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "bacheca"
+}
